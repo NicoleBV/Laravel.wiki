@@ -5,7 +5,7 @@
 * Instalar [composer](https://getcomposer.org/download/)
 * Abrir PowerShell como Administrador y ejecutar > composer create-project --prefer-dist laravel/laravel blog
 
-# Inicar Lavarel
+# Iniciar Lavarel
 
 * Ejecutar comando > php artisan serve
 * ruta [http://localhost:8000](http://localhost:8000) o [http://127.0.0.1:8000](http://127.0.0.1:8000)
