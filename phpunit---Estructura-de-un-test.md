@@ -18,10 +18,15 @@ function an_authenticated_user_can_create_statuses() {
 	$this->actingAs($user); //Actuando como usuario autentificado
 
 	//	When -> Cuando hace un post request a status
+
 	$this->post(route(‘status.store’), [‘body’ => ‘Mi primer status’]);
+
 /*	Then -> Entonces veo un nuevo estado en la base de datos*/
+
 $this->assertDatabaseHas(‘statuses’, [
 	‘body’ => ‘Mi primer status’
-]); /*Verifica si los datos propuestos se encuentran en la base de datos*/
+]);
+ /*Verifica si los datos propuestos se encuentran en la base de datos*/
+
 }
 `
