@@ -8,7 +8,7 @@ Ejemplo Hacer un test
 3)	Then -> Entonces veo un nuevo estado en la base de datos
 
 
-`/** @test */
+/** @test */
 function an_authenticated_user_can_create_statuses() {
 
 	 //	Given -> Teniendo un usuario autentificado
@@ -29,4 +29,3 @@ $this->assertDatabaseHas(‘statuses’, [
  /*Verifica si los datos propuestos se encuentran en la base de datos*/
 
 }
-`
