@@ -8,10 +8,15 @@ test->Unit	 Para pruebas individuales a métodos específicos que no requieran p
 
 ***********************************************************
 /** @test */
+
 function it_loads_the_users_list_page(){
+
 	$this->get(‘/usuarios’)
+
 		->assertStatus(200)
+
 		->assertSee(‘Usuarios’);
+
 }
 
 $this->get(‘/usuarios’) Petición get a una url dada
