@@ -7,6 +7,7 @@ Ejemplo Hacer un test
 2)	When -> Cuando hace un post request a status
 3)	Then -> Entonces veo un nuevo estado en la base de datos
 
+**********************************************************************************************
 
 /** @test */
 function an_authenticated_user_can_create_statuses() {
@@ -29,3 +30,6 @@ $this->assertDatabaseHas(‘statuses’, [
  /*Verifica si los datos propuestos se encuentran en la base de datos*/
 
 }
+
+
+**********************************************************************************************
